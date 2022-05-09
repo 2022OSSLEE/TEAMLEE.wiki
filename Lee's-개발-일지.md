@@ -6,6 +6,15 @@ void readMovie(Movie m){
     printf("%3s %7s %7s %7d %7s\n", m.name, m.gamdog, m.type, m.c, m.intro);
 }
 ```
+> 영화 하나를 읽어오는 함수.     
+>  
+> 출력하는 영화 정보의 순서는   
+> 
+> 영화 제목 / 감독 / 장르 / 제작국가 / 한줄평   
+>
+> 이다.   
+>
+> return값 : X (void)
 * #### listMovie
 ```C
 void listMovie(Movie *m,int count){
@@ -19,6 +28,17 @@ void listMovie(Movie *m,int count){
     printf("\n");
 }
 ```
+> 저장된 영화 리스트를 출력하는 함수.     
+>  
+> 출력하는 영화 정보의 순서는   
+> 
+> 영화 제목 / 감독 / 장르 / 제작국가 / 한줄평   
+>
+> 이다.   
+>
+> return값 : X (void)
+> 
+>listMovie 함수 안에 readMovie 함수가 구현돼 있다.
 * #### createMovie
 ```C
 int createMovie(Movie *m) {
@@ -75,6 +95,13 @@ int deleteMovie(Movie *m){
     return 0;
 }
 ```
+> 영화 하나를 삭제하는 함수.     
+>  
+> 삭제하는 동작은   
+> 
+> 삭제할 영화의 no.을 입력 받아서 삭제함. 
+>
+> return값 : 0을 리턴.
 * #### selectDataNo
 ```C
 int selectDataNo(Movie *m, int count) {

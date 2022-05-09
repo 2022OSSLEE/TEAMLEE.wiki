@@ -1,13 +1,13 @@
 ## Functions
 
 * #### readMovie
-```
+```C
 void readMovie(Movie m){
     printf("%3s %7s %7s %7d %7s\n", m.name, m.gamdog, m.type, m.c, m.intro);
 }
 ```
 * #### listMovie
-```
+```C
 void listMovie(Movie *m,int count){
     printf("\nNo. Name    director   장르   제작국가  한줄평\n");
     printf("================================\n");
@@ -20,7 +20,7 @@ void listMovie(Movie *m,int count){
 }
 ```
 * #### createMovie
-```
+```C
 int createMovie(Movie *m) {
     printf("제목: ");
     getchar();
@@ -44,8 +44,17 @@ int createMovie(Movie *m) {
     return 1;
 }
 ```
+> 영화 하나를 추가하는 함수.     
+>  
+> 입력 받는 영화 정보의 순서는   
+> 
+> 영화 제목 / 감독 / 장르 / 제작국가 / 한줄평   
+>
+> 이다.   
+>
+> return값 : count+1을 위해 1을 리턴.
 * #### updateMovie
-```
+```C
 int updateMovie(Movie *m) {
     // createMovie와 동일
 
@@ -53,8 +62,13 @@ int updateMovie(Movie *m) {
     return 0;
 }
 ```
+> 하나의 영화 정보를 수정하는 함수.   
+>  
+> 입력받는 정보의 순서는 createMovie와 같다.   
+> 
+> return값 : count에 변화가 없으므로 0을 리턴.
 * #### deleteMovie
-```
+```C
 int deleteMovie(Movie *m){
     m->c=-1;
     printf("==> 삭제됨!\n");
@@ -62,7 +76,7 @@ int deleteMovie(Movie *m){
 }
 ```
 * #### selectDataNo
-```
+```C
 int selectDataNo(Movie *m, int count) {
     int no;
     listMovie(m, count);
@@ -71,8 +85,13 @@ int selectDataNo(Movie *m, int count) {
     return no;
 }
 ```
+> 수정 or 삭제할 영화 번호를 묻는 함수.   
+> 
+> 사용자로부터 번호를 입력받고 (취소할 시 0),
+>
+> 입력받은 번호를 return 한다.   
 * #### selectMenu
-```
+```C
 int selectMenu(){
     int menu;
     printf("\n*** 나만의 영화첩 ***\n");
@@ -86,6 +105,11 @@ int selectMenu(){
     return menu;
 }
 ```
+> 수행할 작업 번호를 묻는 함수.   
+> 
+> 작업 번호를 사용자로부터 입력받고,   
+> 
+> 입력받은 번호를 return 한다.
 
 * Result Image    
 <img width="50%" src="https://user-images.githubusercontent.com/103708164/167405844-2ca44aca-8dc3-4305-a9b9-1c7445bd82e4.png">      

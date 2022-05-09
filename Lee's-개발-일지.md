@@ -1,15 +1,15 @@
 ## Functions
 
-#### * listMovie
+* #### listMovie
 
-#### * readMovie
+* #### eadMovie
 
-#### * createMovie
+* #### createMovie
 
-#### * updateMovie
+* #### updateMovie
 
-#### * deleteMovie
+* #### deleteMovie
 
-#### * selectDataNo
+* #### selectDataNo
 
-#### * selectMenu
+* #### selectMenu

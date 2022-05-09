@@ -2,7 +2,7 @@
 
 * #### listMovie
 
-* #### eadMovie
+* #### readMovie
 
 * #### createMovie
 

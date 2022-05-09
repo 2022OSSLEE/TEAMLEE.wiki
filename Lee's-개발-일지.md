@@ -1,8 +1,13 @@
 ## Functions
 
-* #### listMovie
-
 * #### readMovie
+```
+void readMovie(Movie m){
+    printf("%3s %7s %7s %7d %7s\n", m.name, m.gamdog, m.type, m.c, m.intro);
+}
+```
+
+* #### listMovie
 
 * #### createMovie
 

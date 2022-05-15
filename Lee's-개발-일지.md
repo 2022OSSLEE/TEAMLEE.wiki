@@ -138,6 +138,7 @@ int selectMenu(){
 > 
 > 입력받은 번호를 return 한다.
 
+* #### savaData
 ```C
 void saveData(Movie *m, int count) {
     FILE *fp;
@@ -156,6 +157,7 @@ void saveData(Movie *m, int count) {
 > 
 > movie.txt 파일로 저장한다.    
 
+* #### loadData
 ```C
 int loadData(Movie *m){
         int count = 0;
@@ -178,8 +180,9 @@ int loadData(Movie *m){
         return count;
 }
 ```
-> 
+>
 
+* #### searchMovie
 ```C
 void searchMovie(Movie *m, int count) {
         int* scnt = 0;

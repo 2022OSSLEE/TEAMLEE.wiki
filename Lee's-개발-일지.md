@@ -138,6 +138,80 @@ int selectMenu(){
 > 
 > 입력받은 번호를 return 한다.
 
+```C
+void saveData(Movie *m, int count) {
+    FILE *fp;
+    fp = fopen("movie.txt", "wt");
+
+    for(int i=0; i<count; i++) {
+        if(m[i].c == -1) continue;
+        fprintf(fp, "%s %s %s %d %s\n", m[i].name, m[i].gamdog, m[i].type, m[i].c, m[i].intro);
+    }
+    fclose(fp);
+
+    printf("=> 저장됨!\n");
+}
+```
+> 추가한 영화 정보를 txt 파일로 저장하는 함수.   
+> 
+> movie.txt 파일로 저장한다.    
+
+```C
+int loadData(Movie *m){
+        int count = 0;
+        FILE *fp;
+
+        fp = fopen("movie.txt", "rw");
+        int i;
+        for(; i<100; i++){
+                fscanf(fp,"%s",m->name);
+                if(feof(fp)) break;
+                fscanf(fp,"%s",m->gamdog);
+                fscanf(fp,"%s",m->type);
+                fscanf(fp,"%d",&m->c);
+                fscanf(fp,"%s",m->intro);
+
+        }
+        fclose(fp);
+
+        printf("=> 로딩 성공!\n");
+        return count;
+}
+```
+> 
+
+```C
+void searchMovie(Movie *m, int count) {
+        int* scnt = 0;
+        char search[100];
+
+        printf("검색할 영화제목은? ");
+        getchar();
+        fgets(search, 100, stdin);
+        search[strlen(search) - 1] = '\0';
+
+        printf("==================================\n");
+        for(int i=0; i<count; i++) {
+                if(m[i].c == -1) continue;
+                if(strstr(m[i].name, search)) {
+                        printf("%2d", i+1);
+                        readMovie(m[i]);
+                        scnt++;
+                }
+        }
+        if(scnt == 0) printf("=> 검색된 데이터 없음!");
+        printf("\n");
+}
+```
+> 영화 제목을 검색하는 함수.
+>
+> 영화 제목을 사용자로부터 입력받고,
+> 
+> 해당되는 영화가 있으면 모두 출력한다.
+>
+> 없을 경우 (scnt == 0) : "검색된 데이터 없음!" 출력
+
+
 * Result Image    
 <img width="50%" src="https://user-images.githubusercontent.com/103708164/167405844-2ca44aca-8dc3-4305-a9b9-1c7445bd82e4.png">      
 <img width="50%" src="https://user-images.githubusercontent.com/103708164/167405848-aa75fe2e-7cdc-4d04-a171-cc3320fb86b2.png">

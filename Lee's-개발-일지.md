@@ -244,5 +244,5 @@ void searchMovie(Movie *m, int count) {
 
 
 **movie.txt 내용**
-<img width="295" alt="movie" src="https://user-images.githubusercontent.com/103708164/168579025-10b1d509-6989-4017-b242-4e691c401149.png">
+>> <img width="295" alt="movie" src="https://user-images.githubusercontent.com/103708164/168579025-10b1d509-6989-4017-b242-4e691c401149.png">
 

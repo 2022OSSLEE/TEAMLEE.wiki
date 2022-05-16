@@ -48,5 +48,19 @@ member2
   [전산전자공학부 / 21학번 / kuyper RC ]    
 ```
 
-*역할*    
- 
+*담당한 함수*    
+```C
+1. 이성희
+    readMovie // 하나의 영화 정보 조회
+    listMovie // 영화 목록 조회
+    deleteMovie // 영화 정보 삭제
+    loadData // 저장된 영화 정보를 로드하는 함수
+
+2. 이예린
+    createMovie // 영화 정보 추가
+    updateMovie // 영화 정보 수정
+    selectDataNo // 수정/삭제할 영화 번호 묻기
+    selectMenu // 작업 번호 묻기
+    savaData // 영화 정보 저장
+    searchMovie // 영화 제목 검색
+```

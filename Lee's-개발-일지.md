@@ -231,18 +231,18 @@ void searchMovie(Movie *m, int count) {
 
 
 ## Result Image for Lab12
-*로딩 및 추가*
-<img width="271" alt="로딩 및 추가" src="https://user-images.githubusercontent.com/103708164/168578922-972bd863-c49d-4c15-ab70-ac8b980dc3e3.png">
+**로딩 및 추가**
+>> <img width="271" alt="로딩 및 추가" src="https://user-images.githubusercontent.com/103708164/168578922-972bd863-c49d-4c15-ab70-ac8b980dc3e3.png">
 
 
-*조회 및 수정*
-<img width="389" alt="조회 및 수정" src="https://user-images.githubusercontent.com/103708164/168578953-907c57e9-434f-459d-a7d7-ae9310a0847a.png">
+**조회 및 수정**
+>> <img width="389" alt="조회 및 수정" src="https://user-images.githubusercontent.com/103708164/168578953-907c57e9-434f-459d-a7d7-ae9310a0847a.png">
 
 
-*저장, 삭제, 검색, 종료*
-<img width="391" alt="저장 삭제 검색 종료" src="https://user-images.githubusercontent.com/103708164/168578994-012d91da-4c7a-4eda-9f7c-eede8e061362.png">
+**저장, 삭제, 검색, 종료**
+>> <img width="391" alt="저장 삭제 검색 종료" src="https://user-images.githubusercontent.com/103708164/168578994-012d91da-4c7a-4eda-9f7c-eede8e061362.png">
 
 
-*movie.txt 내용*
+**movie.txt 내용**
 <img width="295" alt="movie" src="https://user-images.githubusercontent.com/103708164/168579025-10b1d509-6989-4017-b242-4e691c401149.png">
 

@@ -180,7 +180,13 @@ int loadData(Movie *m){
         return count;
 }
 ```
->
+> movie.txt에 저장된 영화를 로드하는 함수
+
+> movie.txt에 저장된 영화 목록들을 실행파일 실행 직후, 
+
+> 모두 출력한다.
+
+> 로딩 성공! 메세지 출력
 
 * #### searchMovie
 ```C
@@ -215,6 +221,24 @@ void searchMovie(Movie *m, int count) {
 > 없을 경우 (scnt == 0) : "검색된 데이터 없음!" 출력
 
 
-* Result Image    
+* Result Image for Lab11
 <img width="50%" src="https://user-images.githubusercontent.com/103708164/167405844-2ca44aca-8dc3-4305-a9b9-1c7445bd82e4.png">      
 <img width="50%" src="https://user-images.githubusercontent.com/103708164/167405848-aa75fe2e-7cdc-4d04-a171-cc3320fb86b2.png">
+
+
+* Result Image for Lab12
+> 로딩 및 추가
+<img width="271" alt="로딩 및 추가" src="https://user-images.githubusercontent.com/103708164/168578922-972bd863-c49d-4c15-ab70-ac8b980dc3e3.png">
+
+
+> 조회 및 수정
+<img width="389" alt="조회 및 수정" src="https://user-images.githubusercontent.com/103708164/168578953-907c57e9-434f-459d-a7d7-ae9310a0847a.png">
+
+
+> 저장, 삭제, 검색, 종료
+<img width="391" alt="저장 삭제 검색 종료" src="https://user-images.githubusercontent.com/103708164/168578994-012d91da-4c7a-4eda-9f7c-eede8e061362.png">
+
+
+> movie.txt 내용
+<img width="295" alt="movie" src="https://user-images.githubusercontent.com/103708164/168579025-10b1d509-6989-4017-b242-4e691c401149.png">
+
